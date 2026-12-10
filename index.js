@@ -22,7 +22,7 @@ async function startBot() {
         if (u.connection === 'close') startBot()
     })
 
-    sock.ev.on('messages.upsert', async ({ messages }) => {
+    sock.ev.on('messages.upsert', async ({ messages }) => { console.log('📩 NEW MESSAGE RECEIVED:', JSON.stringify(messages[0]?.message));
         const msg = messages[0]
         if (!msg.message || msg.key.fromMe) return
         const groupId = msg.key.remoteJid
