@@ -1,5 +1,6 @@
 import makeWASocket, { useMultiFileAuthState, DisconnectReason } from '@whiskeysockets/baileys'
-import pino from 'pino' import http from 'http';
+import pino from 'pino' 
+import http from 'http';
 http.createServer((req, res) => res.end('Savage Bot Online')).listen(process.env.PORT || 3000);
 
 const PHONE_NUMBER = '263788096392'
